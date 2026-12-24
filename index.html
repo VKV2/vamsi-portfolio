@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krishna Vamsi Veluvali | Systems Engineer · Embedded · VLSI</title>
+  <meta name="description" content="Portfolio of Krishna Vamsi Veluvali: Systems Engineer at Infosys with an ECE background in embedded systems, VLSI design and test automation.">
+  <meta property="og:title" content="Krishna Vamsi Veluvali">
+  <meta property="og:description" content="Systems Engineer · Embedded Systems · VLSI · Test Automation">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#05060a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo" aria-label="Back to top">KV<span>.</span></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    <nav id="menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-cta">Let's talk</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <canvas id="circuit" aria-hidden="true"></canvas>
+      <div class="orb orb-a" aria-hidden="true"></div>
+      <div class="orb orb-b" aria-hidden="true"></div>
+      <div class="hero-grid wrap">
+        <div>
+          <p class="pill enter" style="--d:.1s"><b></b> Systems Engineer at Infosys</p>
+          <h1>
+            <span class="line"><span style="--d:.2s">Krishna</span></span>
+            <span class="line"><span class="grad" style="--d:.32s">Vamsi</span></span>
+            <span class="line small"><span style="--d:.44s">Veluvali</span></span>
+          </h1>
+          <p class="typer enter" style="--d:.7s"><span class="mono">&gt;</span> I work with <span id="typed">embedded systems</span><span class="caret"></span></p>
+          <p class="lede enter" style="--d:.85s">An Electronics &amp; Communication engineer who moves between silicon and software, from CMOS gates and STM32 peripherals to automated web testing.</p>
+          <div class="actions enter" style="--d:1s">
+            <a href="#projects" class="btn primary magnetic">View projects <span>→</span></a>
+            <a href="#contact" class="btn ghost magnetic">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="chip-stage enter" style="--d:.6s" aria-hidden="true">
+          <div class="chip" data-tilt="18">
+            <div class="ring"></div>
+            <div class="pins top"></div><div class="pins bottom"></div>
+            <div class="pins left"></div><div class="pins right"></div>
+            <div class="die">
+              <span class="mono">VKV · 2025</span>
+              <strong>KV</strong>
+              <span class="mono">RISC-V / STM32</span>
+              <div class="scan"></div>
+            </div>
+          </div>
+          <span class="float f1 mono">Verilog</span>
+          <span class="float f2 mono">Playwright</span>
+          <span class="float f3 mono">UART</span>
+          <span class="float f4 mono">Apex</span>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint mono" aria-label="Scroll to about">scroll<i></i></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="track" data-marquee>
+        <span>Verilog</span><span>STM32</span><span>Cadence Virtuoso</span><span>AUTOSAR</span><span>Playwright</span><span>Selenium</span><span>Salesforce</span><span>RISC-V</span><span>ModelSim</span><span>Tosca</span>
+      </div>
+    </div>
+
+    <section id="about" class="section wrap">
+      <p class="eyebrow reveal">01 — About</p>
+      <h2 class="big reveal">I like knowing how things work, <em>from the logic gate up</em> to the browser window.</h2>
+      <div class="about-grid">
+        <p class="reveal">I studied Electronics and Communication Engineering at Vellore Institute of Technology, where I built IoT and security systems, simulated wireless networks and designed RTL. Today I'm a Systems Engineer at Infosys, training across Salesforce and modern test automation.</p>
+        <div class="stats">
+          <div class="stat reveal" data-tilt="8"><strong data-count="8.34" data-dec="2">8.34</strong><span>B.Tech CGPA</span></div>
+          <div class="stat reveal" data-tilt="8"><strong data-count="4">4</strong><span>Engineering projects</span></div>
+          <div class="stat reveal" data-tilt="8"><strong data-count="4">4</strong><span>Industry roles &amp; trainings</span></div>
+          <div class="stat reveal" data-tilt="8"><strong data-count="96.5" data-dec="1" data-suffix="%">96.5%</strong><span>Class XII score</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section wrap">
+      <p class="eyebrow reveal">02 — Skills</p>
+      <h2 class="reveal">The toolkit</h2>
+      <div class="bento">
+        <article class="card wide reveal">
+          <h3>Programming</h3>
+          <ul class="tags"><li>C</li><li>Java</li><li>JavaScript</li><li>SQL</li><li>Verilog (basics)</li></ul>
+          <pre class="code mono" aria-hidden="true"><span class="k">module</span> engineer(<span class="k">input</span> clk, <span class="k">output reg</span> ideas);
+  <span class="k">always</span> @(<span class="k">posedge</span> clk)
+    ideas &lt;= <span class="n">1'b1</span>;
+<span class="k">endmodule</span></pre>
+        </article>
+        <article class="card reveal">
+          <h3>VLSI</h3>
+          <ul class="tags"><li>CMOS Implementation</li><li>Digital Electronics</li><li>RISC-V Basics</li><li>Simulation &amp; Verification</li></ul>
+        </article>
+        <article class="card reveal">
+          <h3>Embedded</h3>
+          <ul class="tags"><li>STM32</li><li>UART</li><li>ADC</li><li>GPIO</li><li>AUTOSAR</li></ul>
+        </article>
+        <article class="card reveal">
+          <h3>Testing &amp; CRM</h3>
+          <ul class="tags"><li>Playwright</li><li>Selenium WebDriver</li><li>Tricentis Tosca</li><li>Salesforce</li><li>Apex</li><li>SOQL</li><li>Flows</li></ul>
+        </article>
+        <article class="card wide reveal">
+          <h3>Design &amp; simulation tools</h3>
+          <ul class="tags"><li>Cadence Virtuoso</li><li>ModelSim</li><li>Multisim</li><li>Cisco Packet Tracer</li><li>OptiSystem</li></ul>
+          <svg class="wave" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45H40V15H90V45H120V15H150V45H220V15H290V45H330V15H360V45H430V15H470V45H520V15H570V45H600"/></svg>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section wrap">
+      <p class="eyebrow reveal">03 — Experience</p>
+      <h2 class="reveal">Signal path so far</h2>
+      <ol class="timeline">
+        <span class="trace" aria-hidden="true"><i></i></span>
+        <li class="reveal">
+          <time class="mono">Feb 2026 — Present</time>
+          <div class="card">
+            <h3>Systems Engineer <span>· Infosys Limited</span></h3>
+            <ul>
+              <li>Trained in Salesforce: CRM fundamentals, configuration, Apex, SOQL, Flows and automation.</li>
+              <li>Hands-on training in Playwright with JavaScript for web application test automation.</li>
+              <li>Learned Selenium WebDriver for browser automation and functional testing.</li>
+              <li>Trained in Tricentis Tosca for model-based test automation and test case execution.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <time class="mono">Apr — Jul 2025</time>
+          <div class="card">
+            <h3>Embedded Systems Trainee <span>· KPIT Technologies, Pune</span></h3>
+            <ul>
+              <li>Hands-on work on STM32 boards with UART, timers, ADCs and GPIOs.</li>
+              <li>Learned the AUTOSAR architecture.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <time class="mono">Nov 2023</time>
+          <div class="card">
+            <h3>VLSI Design Methodology <span>· Maven Silicon Softech</span></h3>
+            <ul>
+              <li>RISC-V RV32I RTL design using Verilog HDL.</li>
+              <li>Designed and simulated an alarm clock in RTL using ModelSim.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <time class="mono">Oct 2023</time>
+          <div class="card">
+            <h3>VLSI Trainee <span>· OROM Corp Pvt Ltd, Chennai</span></h3>
+            <ul>
+              <li>Designed CMOS logic gates and analysed propagation delay and power using Cadence Virtuoso.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="projects" class="section wrap">
+      <p class="eyebrow reveal">04 — Projects</p>
+      <h2 class="reveal">Things I've built</h2>
+
+      <article class="project reveal">
+        <div class="visual"><canvas data-viz="swarm"></canvas><span class="hint mono">move your pointer: the swarm follows</span></div>
+        <div class="info">
+          <span class="num mono">P/01</span>
+          <h3>Swarm-optimised resource allocation in cognitive radio</h3>
+          <p>Applied Particle Swarm Optimization to resource allocation in a cognitive radio ad-hoc network, simulated with fixed node count, network dimension, packet generation rate and simulation time.</p>
+          <p class="meta">Guided by Dr. Vivek Rajpoot</p>
+          <ul class="tags"><li>PSO</li><li>Cognitive Radio</li><li>Ad-hoc Networks</li></ul>
+        </div>
+      </article>
+
+      <article class="project flip reveal">
+        <div class="visual"><canvas data-viz="finger"></canvas><span class="hint mono">two factors, one door</span></div>
+        <div class="info">
+          <span class="num mono">P/02 <b>Active</b></span>
+          <h3>Multi-layer biometric authentication</h3>
+          <p>A high-security access control system that asks for both a fingerprint and a passkey, so only authorised users get in. Built with a fingerprint sensor, solenoid lock, relay module and Arduino Uno.</p>
+          <ul class="tags"><li>Arduino Uno</li><li>Fingerprint sensor</li><li>Relay &amp; solenoid</li><li>Adafruit library</li></ul>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="visual"><canvas data-viz="parking"></canvas><span class="hint mono">live slot simulation</span></div>
+        <div class="info">
+          <span class="num mono">P/03</span>
+          <h3>Smart parking, an IoT application</h3>
+          <p>A connected parking system where infrared sensors detect vehicles and servo motors drive the gate, all run by an ESP32.</p>
+          <ul class="tags"><li>ESP32</li><li>IR sensors</li><li>Servo motors</li><li>Adafruit</li></ul>
+        </div>
+      </article>
+
+      <article class="project flip reveal">
+        <div class="visual"><canvas data-viz="light"></canvas><span class="hint mono">data carried on light</span></div>
+        <div class="info">
+          <span class="num mono">P/04</span>
+          <h3>Indoor visible light communication</h3>
+          <p>Proposed an optimal filtering scheme that gives a high Q factor and a low bit error rate for VLC systems, even with ambient light noise.</p>
+          <ul class="tags"><li>VLC</li><li>OptiSystem</li><li>Q factor</li><li>BER</li></ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="education" class="section wrap">
+      <p class="eyebrow reveal">05 — Education</p>
+      <h2 class="reveal">Where I learned it</h2>
+      <div class="edu">
+        <article class="card reveal" data-tilt="7">
+          <time class="mono">2021 — 2025</time>
+          <h3>B.Tech, Electronics &amp; Communication</h3>
+          <p>Vellore Institute of Technology, Vellore</p>
+          <strong>8.34 <small>CGPA</small></strong>
+        </article>
+        <article class="card reveal" data-tilt="7">
+          <time class="mono">2021</time>
+          <h3>Class XII, MPC</h3>
+          <p>Sri Prakash Junior College, Payakaraopeta</p>
+          <strong>96.5<small>%</small></strong>
+        </article>
+        <article class="card reveal" data-tilt="7">
+          <time class="mono">2019</time>
+          <h3>Class X</h3>
+          <p>Sri Prakash Vidyaniketan, Payakaraopeta</p>
+          <strong>10 <small>GPA</small></strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="stellar">
+      <canvas id="stars" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <p class="eyebrow reveal">06 — Beyond the lab</p>
+        <h2 class="reveal">Looking up</h2>
+        <p class="reveal">Core member of <b>VIT Stellar</b>. Managed the astrosymposium and stargazing sessions at Gravitas 2022.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section wrap contact">
+      <p class="eyebrow reveal">07 — Contact</p>
+      <h2 class="huge reveal">Let's build<br><span class="grad">something.</span></h2>
+      <p class="reveal">Have a role, a project or a question? My inbox is open.</p>
+      <div class="actions reveal">
+        <a class="btn primary magnetic" href="mailto:vkvvamsi1@gmail.com">Email me <span>→</span></a>
+        <button class="btn ghost magnetic" id="copy" data-email="vkvvamsi1@gmail.com">Copy email</button>
+        <a class="btn ghost magnetic" href="https://www.linkedin.com/in/krishna-vamsi-veluvali-24b8a4237" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span id="year">2026</span> Krishna Vamsi Veluvali</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
